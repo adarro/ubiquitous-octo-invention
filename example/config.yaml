@@ -1,8 +1,8 @@
 # https://contributors.home-assistant.io/apps/reference/configuration/
-name: Fire TV HTTP Service
+name: Grimblewyre Fire TV Remote
 version: "0.0.1"
 slug: grimblewyre
-description: Http service for Fire TV
+description: Local functional, automatable replacement for your Fire TV Remote
 url: "https://github.com/adarro/ubiquitous-octo-invention/tree/main/example"
 arch:
   - aarch64
@@ -14,4 +14,6 @@ options:
   message: "Hello world..."
 schema:
   message: "str?"
-image: "ghcr.io/adarro/ubiquitous-octo-invention"
+# comment out image field when developing locally to have the Supervisor build the image
+# image: "ghcr.io/adarro/ubiquitous-octo-invention"
+# Restore the image field when publishing the app
