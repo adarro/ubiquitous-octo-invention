@@ -1,9 +1,9 @@
 # https://contributors.home-assistant.io/apps/reference/configuration/
-name: Example app
-version: "1.3.1"
-slug: example
-description: Example app
-url: "https://github.com/home-assistant/apps-example/tree/main/example"
+name: Fire TV HTTP Service
+version: "0.0.1"
+slug: grimblewyre
+description: Http service for Fire TV
+url: "https://github.com/adarro/ubiquitous-octo-invention/tree/main/example"
 arch:
   - aarch64
   - amd64
@@ -14,4 +14,4 @@ options:
   message: "Hello world..."
 schema:
   message: "str?"
-image: "ghcr.io/home-assistant/app-example"
+image: "ghcr.io/adarro/ubiquitous-octo-invention"
